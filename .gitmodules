@@ -31,3 +31,6 @@
 [submodule "Modul-11"]
 	path = Modul-11
 	url = https://github.com/Refki515/Modul-11-Manajemen-State-dengan-GetX.git
+[submodule "Modul-13"]
+	path = Modul-13
+	url = https://github.com/Refki515/Modul-13-Operasi-CRUD-Create-Read-Update-Delete-di-Flutter-dengan-REST-API.git
