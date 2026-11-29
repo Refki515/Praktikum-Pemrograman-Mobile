@@ -1,21 +1,21 @@
 # Praktikum Pemrograman Mobile - Flutter
 
-Repositori induk praktikum Pemrograman Mobile (Flutter) - Semester 5. Mengacu pada silabus resmi perkuliahan.
+Repositori induk praktikum Pemrograman Mobile (Flutter) - Semester 5.
 
-| Modul | Topik / Materi | Repository |
-|:---:|---|:---:|
-| 01 | Pengenalan Mobile Programming dan Setup Lingkungan | [Modul-01](https://github.com/Refki515/Modul-01-Pengenalan-Mobile-Programming-dan-Setup-Lingkungan) |
-| 02 | Widget Row dan Column | [Modul-02](https://github.com/Refki515/Modul-02-Widget-Row-dan-Column) |
-| 03 | Pengaturan Layout Row dan Column di Flutter | [Modul-03](https://github.com/Refki515/Modul-03-Pengaturan-Layout-Row-dan-Column-di-Flutter) |
-| 04 | Widget Flexible dan Expanded | [Modul-04](https://github.com/Refki515/Modul-04-Widget-Flexible-dan-Expanded) |
-| 05 | Widget SizedBox, Spacer, dan Card | [Modul-05](https://github.com/Refki515/Modul-05-Widget-SizedBox-Spacer-dan-Card) |
-| 06 | Widget GridView, ListView, GridView.builder, dan ListView.builder | [Modul-06](https://github.com/Refki515/Modul-06-Widget-GridView-ListView-GridView.builder-dan-ListView.builder) |
-| 07 | Navigasi Antar Halaman Menggunakan MaterialPageRoute dan Named Route | [Modul-07](https://github.com/Refki515/Modul-07-Navigasi-Antar-Halaman-Menggunakan-MaterialPageRoute-dan-Named-Route) |
-| 08 | Navigasi Antar Halaman dengan Mengirimkan Argumen Menggunakan Named Route | [Modul-08](https://github.com/Refki515/Modul-08-Navigasi-Antar-Halaman-dengan-Mengirimkan-Argumen-Menggunakan-Named-Route) |
-| 09 | StatefulWidget | [Modul-09](https://github.com/Refki515/Modul-09-StatefulWidget) |
-| 10 | Desain GUI, Navigasi, dan Integrasi API dengan JSON Serialization di Flutter | [Modul-10](https://github.com/Refki515/Modul-10-Desain-GUI-Navigasi-dan-Integrasi-API-dengan-JSON-Serialization-di-Flutter) |
-| 11 | Manajemen State dengan GetX | [Modul-11](https://github.com/Refki515/Modul-11-Manajemen-State-dengan-GetX) |
-| 13 | Operasi CRUD (Create, Read, Update, Delete) di Flutter dengan REST API | [Modul-13](https://github.com/Refki515/Modul-13-Operasi-CRUD-Create-Read-Update-Delete-di-Flutter-dengan-REST-API) |
+| Modul | Topik / Materi | Repository | Laporan PDF |
+|:---:|---|:---:|:---:|
+| 01 | Pengenalan Mobile Programming dan Setup Lingkungan | [Modul-01](https://github.com/Refki515/Modul-01-Pengenalan-Mobile-Programming-dan-Setup-Lingkungan) | - |
+| 02 | Widget Row dan Column | [Modul-02](https://github.com/Refki515/Modul-02-Widget-Row-dan-Column) | - |
+| 03 | Pengaturan Layout Row dan Column di Flutter | [Modul-03](https://github.com/Refki515/Modul-03-Pengaturan-Layout-Row-dan-Column-di-Flutter) | - |
+| 04 | Widget Flexible dan Expanded | [Modul-04](https://github.com/Refki515/Modul-04-Widget-Flexible-dan-Expanded) | - |
+| 05 | Widget SizedBox, Spacer, dan Card | [Modul-05](https://github.com/Refki515/Modul-05-Widget-SizedBox-Spacer-dan-Card) | - |
+| 06 | Widget GridView, ListView, GridView.builder, dan ListView.builder | [Modul-06](https://github.com/Refki515/Modul-06-Widget-GridView-ListView-GridView.builder-dan-ListView.builder) | - |
+| 07 | Navigasi Antar Halaman Menggunakan MaterialPageRoute dan Named Route | [Modul-07](https://github.com/Refki515/Modul-07-Navigasi-Antar-Halaman-Menggunakan-MaterialPageRoute-dan-Named-Route) | - |
+| 08 | Navigasi Antar Halaman dengan Mengirimkan Argumen Menggunakan Named Route | [Modul-08](https://github.com/Refki515/Modul-08-Navigasi-Antar-Halaman-dengan-Mengirimkan-Argumen-Menggunakan-Named-Route) | - |
+| 09 | StatefulWidget | [Modul-09](https://github.com/Refki515/Modul-09-StatefulWidget) | - |
+| 10 | Desain GUI, Navigasi, dan Integrasi API dengan JSON Serialization | [Modul-10](https://github.com/Refki515/Modul-10-Desain-GUI-Navigasi-dan-Integrasi-API-dengan-JSON-Serialization-di-Flutter) | [PDF](https://github.com/Refki515/Modul-10-Desain-GUI-Navigasi-dan-Integrasi-API-dengan-JSON-Serialization-di-Flutter/blob/main/240605110232_Muhammad%20Refki%20Andesta_Laporan%20dan%20Tugas%20Praktikum%20modul%2010.pdf) |
+| 11 | Manajemen State dengan GetX | [Modul-11](https://github.com/Refki515/Modul-11-Manajemen-State-dengan-GetX) | [PDF](https://github.com/Refki515/Modul-11-Manajemen-State-dengan-GetX/blob/main/240605110232_Muhammad%20Refki%20Andesta_Laporan%20dan%20Tugas%20Praktikum%20modul%2011.pdf) |
+| 13 | Operasi CRUD di Flutter dengan REST API | [Modul-13](https://github.com/Refki515/Modul-13-Operasi-CRUD-Create-Read-Update-Delete-di-Flutter-dengan-REST-API) | [PDF](https://github.com/Refki515/Modul-13-Operasi-CRUD-Create-Read-Update-Delete-di-Flutter-dengan-REST-API/blob/main/Laporan_Praktikum_Modul_13_240605110232_Muhammad_Refki_Andesta.pdf) |
 
 ---
 **Author**: Muhammad Refki Andesta (240605110232)
