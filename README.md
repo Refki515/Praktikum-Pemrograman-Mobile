@@ -1,6 +1,12 @@
-# Praktikum Pemrograman Mobile - Flutter
+# 👋 Halo, Saya Muhammad Refki Andesta! 🎉
 
-Repositori induk praktikum Pemrograman Mobile (Flutter) - Semester 5.
+Mahasiswa Teknik Informatika, UIN Maulana Malik Ibrahim Malang.
+
+## 📋 Informasi Pribadi
+- **Nama**: Muhammad Refki Andesta
+- **NIM**: 240605110232
+
+## 📱 Daftar Proyek Praktikum Mobile
 
 | Modul | Topik / Materi | Repository | Laporan PDF |
 |:---:|---|:---:|:---:|
