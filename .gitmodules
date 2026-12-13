@@ -34,3 +34,6 @@
 [submodule "Modul-13"]
 	path = Modul-13
 	url = https://github.com/Refki515/Modul-13-Operasi-CRUD-Create-Read-Update-Delete-di-Flutter-dengan-REST-API.git
+[submodule "Modul-14"]
+	path = Modul-14
+	url = https://github.com/Refki515/Modul-14-UAS-PetCare.git
